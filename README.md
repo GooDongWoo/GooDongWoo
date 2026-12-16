@@ -92,7 +92,7 @@
 
 ---
 
-<details open>
+<details>
 <summary><h2>Work Experience &amp; Key Projects</h2></summary>
 
 ### Work Experience
